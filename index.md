@@ -14,7 +14,7 @@ Este proyecto, además, ya tiene implementada una pantalla de inicio con cuatro 
 
 ### Pantalla inicial:
 
-![Pantalla inicial](./images/imagen1.jpg)
+![Pantalla inicial](./images/imagen01.jpg)
 
 Como veis, tendremos una pantalla donde se muestran las provincias, otra para comarcas, y un par más para información sobre las comarcas.
 
@@ -28,7 +28,7 @@ Esta pantalla mostrará las tres provincias haciendo uso del widget `CircleAvata
 
 La vista final será la siguiente:
 
-![Provincias](./images/imagen2.jpg)
+![Provincias](./images/imagen02.jpg)
 
 Esta pantalla se implementa en la clase `ProvinciasScreen` (fichero `lib/screens/provincies_screen.dart`), y hace uso del repositorio para obtener la lista de provincias, concretamente, de la función estática `RepositoryEjemplo.obtenerProvincias()`, que nos devuelve una lista de objetos de tipo `Provincia`.
 
@@ -44,7 +44,7 @@ En esta clase, para simplificar, hemos incorporado el widget `ProvinciaRoundButt
 
 En esta pantalla se mostrará una lista de comarcas, haciendo uso de Cards que combinan imagen y nombre de la comarca:
 
-![Comarcas](./images/imagen3.jpg)
+![Comarcas](./images/imagen03.jpg)
 
  
 Esta pantalla se implementa en la clase `ComarcasScreen` (fichero `lib/screens/comarques_screen.dart`), y hace uso del repositorio para obtener la lista de objetos JSON con el nombre y la imagen de cada comarca de la lista. 
@@ -69,13 +69,13 @@ El aspecto de estas dos pantallas podrá ser parecido a las siguientes:
  
 **Información básica sobre la comarca**
 
-![Información Básica](./images/imagen4.jpg)
+![Información Básica](./images/imagen04.jpg)
 
 <br>
 
 **Información ampliada sobre la comarca**
 
-![Información ampliada](./images/imagen5.jpg)
+![Información ampliada](./images/imagen05.jpg)
 
 Las clases para generar estas pantallas son `InfoComarcaGeneral` (fichero `lib/screens/infocomarca_general.dart`) e `InfoComarcaDetall` (fichero `lib/screens/infocomarca_detall.dart`), respectivamente. 
 

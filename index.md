@@ -44,7 +44,7 @@ En esta clase, para simplificar, hemos incorporado el widget `ProvinciaRoundButt
 
 En esta pantalla se mostrará una lista de comarcas, haciendo uso de Cards que combinan imagen y nombre de la comarca:
 
-![Comarcas](./images/imagen03.jpg)
+![Comarcas](./images/imagen03b.jpg)
 
  
 Esta pantalla se implementa en la clase `ComarcasScreen` (fichero `lib/screens/comarques_screen.dart`), y hace uso del repositorio para obtener la lista de objetos JSON con el nombre y la imagen de cada comarca de la lista. 
